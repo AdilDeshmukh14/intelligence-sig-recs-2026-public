@@ -1,0 +1,32 @@
+{
+  "split_counts": {
+    "train": 40,
+    "validation": 16,
+    "test": 24
+  },
+  "parameters": {
+    "train": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "validation": [
+      0.2,
+      0.6
+    ],
+    "test": [
+      0.4,
+      0.8,
+      1.1
+    ]
+  },
+  "all_parameter_intersections_empty": true,
+  "same_initial_condition_grid_across_splits": true,
+  "training_times_max": 6.0,
+  "validation_times_max": 6.0,
+  "test_times_max": 18.0,
+  "noisy_observation_rmse": 0.050133340276386634,
+  "smoothed_observation_rmse": 0.026602161197833565
+}

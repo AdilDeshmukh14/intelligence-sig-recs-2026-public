@@ -1,0 +1,55 @@
+{
+  "cf": {
+    "rerun": "<local-user-directory>\\Documents\\Codex\\2026-09-30\\referenced-chatgpt-conversation-this-is-an\\work\\cf-results-20261001-134013-913",
+    "csvs_exact_excluding_runtime": [
+      "comparison.csv",
+      "mf_d16_l2_0.01_history.csv",
+      "mf_d16_l2_0.0_history.csv",
+      "mf_d32_l2_0.01_history.csv",
+      "mf_d8_l2_0.01_history.csv",
+      "validation_experiments.csv"
+    ],
+    "svg_files_byte_identical": 5,
+    "model_source_hash_unchanged": true,
+    "best_epochs_match_history": true,
+    "rerun_runtime": 109.4470518999733
+  },
+  "ctr": {
+    "rerun": "<local-user-directory>\\Documents\\Codex\\2026-09-30\\referenced-chatgpt-conversation-this-is-an\\work\\ctr-results-20261001-134025-353",
+    "csvs_exact_excluding_runtime": [
+      "comparison.csv",
+      "deeper_dropout_history.csv",
+      "deeper_history.csv",
+      "feature_statistics.csv",
+      "small_history.csv",
+      "test_calibration.csv",
+      "validation_calibration.csv",
+      "validation_experiments.csv"
+    ],
+    "svg_files_byte_identical": 8,
+    "model_source_hash_unchanged": true,
+    "best_epochs_match_history": true,
+    "rerun_runtime": 17.608872399898246
+  },
+  "dlrm": {
+    "rerun": "<local-user-directory>\\Documents\\Codex\\2026-09-30\\referenced-chatgpt-conversation-this-is-an\\work\\dlrm-results-20261001-134103-661",
+    "csvs_exact_excluding_runtime": [
+      "comparison.csv",
+      "concat_d4_ablation_history.csv",
+      "ctr_vs_dlrm.csv",
+      "dot_d4_history.csv",
+      "dot_d8_history.csv",
+      "test_calibration.csv",
+      "validation_calibration.csv",
+      "validation_experiments.csv"
+    ],
+    "svg_files_byte_identical": 8,
+    "model_source_hash_unchanged": true,
+    "best_epochs_match_history": true,
+    "rerun_runtime": 21.596676799934357
+  },
+  "independent_neighbor_reference": "100 similarities + 120 predictions agree with scalar reference",
+  "official_files_unchanged": 42,
+  "reported_metric_tables_match": true,
+  "test_reuse": "Reruns only verify reproducibility; no search/configuration changed and no unselected test evaluation added."
+}

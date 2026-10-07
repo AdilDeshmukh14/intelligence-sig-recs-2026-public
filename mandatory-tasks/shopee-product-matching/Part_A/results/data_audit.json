@@ -1,0 +1,60 @@
+{
+  "training_rows": 34250,
+  "public_test_rows": 3,
+  "product_groups": 11014,
+  "unique_image_filenames": 32412,
+  "unique_image_sha256": 32412,
+  "duplicate_title_rows": 1656,
+  "empty_fields": {
+    "posting_id": 0,
+    "image": 0,
+    "image_phash": 0,
+    "title": 0,
+    "label_group": 0
+  },
+  "group_size_summary": {
+    "count": 11014.0,
+    "mean": 3.109678590884329,
+    "std": 2.940826696705769,
+    "min": 2.0,
+    "25%": 2.0,
+    "50%": 2.0,
+    "75%": 3.0,
+    "max": 51.0
+  },
+  "title_word_summary": {
+    "count": 34250.0,
+    "mean": 9.414861313868613,
+    "std": 4.446719479416699,
+    "min": 1.0,
+    "25%": 6.0,
+    "50%": 9.0,
+    "75%": 12.0,
+    "max": 61.0
+  },
+  "image_dimensions_min": [
+    100,
+    100
+  ],
+  "image_dimensions_max": [
+    5000,
+    5000
+  ],
+  "splits": {
+    "train": {
+      "rows": 20551,
+      "groups": 6608
+    },
+    "validation": {
+      "rows": 6894,
+      "groups": 2197
+    },
+    "test": {
+      "rows": 6805,
+      "groups": 2209
+    }
+  },
+  "missing_or_corrupt_images": 0,
+  "split_seed": 2026,
+  "split_protocol": "60/20/20 of shuffled connected components: label group plus exact image SHA256 and normalized title duplicates"
+}

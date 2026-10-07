@@ -1,0 +1,2 @@
+# Preserve original archives locally without adding datasets to new commits.
+*.zip

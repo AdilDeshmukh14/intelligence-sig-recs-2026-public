@@ -1,0 +1,38 @@
+{
+  "configuration": {
+    "name": "small",
+    "embedding_dimension": 4,
+    "hidden_layers": [
+      32
+    ],
+    "dropout": 0.0,
+    "n": 8000,
+    "roc_auc": 0.7231551241283576,
+    "pr_auc_ap": 0.0813491538074165,
+    "pr_auc_trapezoid": 0.080087967511727,
+    "accuracy": 0.968,
+    "log_loss": 0.13171738386154175,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "threshold": 0.5,
+    "brier": 0.03029590546588248,
+    "best_epoch": 3,
+    "epochs_run": 7,
+    "parameters": 107189,
+    "runtime_seconds": 4.092769999988377,
+    "best_training_log_loss": 0.12221590429544449,
+    "last_training_log_loss": 0.05976191535592079,
+    "last_validation_log_loss": 0.18616266548633575
+  },
+  "selection_metric": "validation log loss",
+  "threshold": 0.11,
+  "threshold_rule": "maximum validation F1 on 0.01..0.99 grid; lowest threshold breaks ties",
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "weight_decay": 1e-05,
+  "batch_size": 512,
+  "seed": 2026,
+  "max_epochs": 25,
+  "patience": 4
+}

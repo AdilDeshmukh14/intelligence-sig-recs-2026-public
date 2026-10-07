@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="500">
+<rect width="850" height="500" fill="white"/>
+<g font-family="Arial" font-size="13">
+<text x="30" y="30" font-size="18">concat_d4_ablation: learning curves</text>
+<path d="M85 330.0 H685" stroke="#ddd"/>
+<text x="20" y="334.0">0.047</text>
+<path d="M85 265.0 H685" stroke="#ddd"/>
+<text x="20" y="269.0">0.087</text>
+<path d="M85 199.99999999999997 H685" stroke="#ddd"/>
+<text x="20" y="203.99999999999997">0.127</text>
+<path d="M85 135.00000000000003 H685" stroke="#ddd"/>
+<text x="20" y="139.00000000000003">0.167</text>
+<path d="M85 70.0 H685" stroke="#ddd"/>
+<text x="20" y="74.0">0.207</text>
+<text x="75.0" y="350">1.00</text>
+<text x="225.0" y="350">2.25</text>
+<text x="375.0" y="350">3.50</text>
+<text x="525.0" y="350">4.75</text>
+<text x="675.0" y="350">6.00</text>
+<text x="220" y="380">Epoch</text>
+<text x="85" y="58">Log loss</text>
+<polyline points="85.00,177.47 205.00,199.47 325.00,236.61 445.00,277.04 565.00,301.06 685.00,318.18" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="85" y="408" fill="#1565c0">Train</text>
+<polyline points="85.00,177.43 205.00,189.39 325.00,180.19 445.00,144.17 565.00,114.19 685.00,81.82" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="85" y="428" fill="#c62828">Validation</text>
+</g></svg>

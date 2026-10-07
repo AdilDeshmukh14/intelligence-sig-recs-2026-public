@@ -1,0 +1,7 @@
+{
+  "neighbor_k": 20,
+  "mf_run": "mf_d8_l2_0.01",
+  "mf_best_epoch": 300,
+  "criterion": "lowest validation RMSE",
+  "test_evaluations_per_selected_method": 1
+}

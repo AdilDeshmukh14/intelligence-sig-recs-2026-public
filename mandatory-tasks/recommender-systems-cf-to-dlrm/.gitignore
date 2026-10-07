@@ -1,0 +1,9 @@
+# Submission safeguards; official root .gitignore and READMEs remain unchanged.
+*.zip
+*.pt
+*.pth
+*.npz
+__pycache__/
+*.pyc
+datasets/*.csv
+results-rerun-*/

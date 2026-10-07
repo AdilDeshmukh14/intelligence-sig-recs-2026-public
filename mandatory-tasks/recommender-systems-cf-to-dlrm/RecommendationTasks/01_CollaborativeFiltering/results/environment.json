@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 12,
+  "device": "CPU; NumPy float64",
+  "seed": 2026,
+  "max_epochs": 300,
+  "patience": 20,
+  "command": "<local-user-directory>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe outputs/Intelligence-SIG-Recs-2026-main/mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/01_CollaborativeFiltering/run_cf.py --data-dir work/datasets",
+  "script_sha256": "57d3eeecebf0377bf4c81e26217314b5f65b0e3b1d84088999b5dba836a106f7",
+  "total_runtime_seconds": 102.99915670021437
+}

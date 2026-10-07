@@ -1,0 +1,81 @@
+{
+  "seed": 2026,
+  "noise_seed": 2027,
+  "noise_sigma": 0.05,
+  "steps": 400,
+  "batch_size": 64,
+  "window_steps": 10,
+  "validation_every": 40,
+  "learning_rate": 0.003,
+  "gradient_clip": 1.0,
+  "optimizer": "Adam",
+  "threads": 2,
+  "dt": 0.1,
+  "train_end": 6.0,
+  "test_end": 18.0,
+  "parameters": {
+    "train": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "validation": [
+      0.2,
+      0.6
+    ],
+    "test": [
+      0.4,
+      0.8,
+      1.1
+    ]
+  },
+  "initial_states": [
+    [
+      -1.8,
+      -0.3
+    ],
+    [
+      -1.8,
+      0.3
+    ],
+    [
+      -0.8,
+      -0.3
+    ],
+    [
+      -0.8,
+      0.3
+    ],
+    [
+      0.8,
+      -0.3
+    ],
+    [
+      0.8,
+      0.3
+    ],
+    [
+      1.8,
+      -0.3
+    ],
+    [
+      1.8,
+      0.3
+    ]
+  ],
+  "g_over_L": 1.0,
+  "smoothing": {
+    "window": 9,
+    "polynomial_order": 2
+  },
+  "validation": "Clean parameter-disjoint full 0-6 second rollouts; no test selection",
+  "experiments": [
+    "node_clean",
+    "gru_clean",
+    "node_noisy",
+    "gru_noisy",
+    "node_smoothed"
+  ]
+}

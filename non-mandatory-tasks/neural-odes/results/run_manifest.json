@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "device": "CPU",
+  "total_seconds": 33.331999000161886,
+  "source_sha256": {
+    "data.py": "8c545e7f9a73629658ba676ff963a0477a1afd030032ce6093274cb8c2a9aca6",
+    "model.py": "128def0db2e501d6f8634b4a91d5ab7b232de8d90468fd77f763b6451a11432c",
+    "reporting.py": "7de6b39e3ec72e1409c2ca67f9fc22dc4da72ec1ea3dd3e04946e16140c20d24",
+    "run.py": "4c2986dbb287451c70d2cd1f55bb7671aa7f41c33fa9bfde128ea35796549418",
+    "test_ode.py": "ea03456ccdf3886c4c6ef03bfcd22e12c2013f23cd7f423f7cd5f91e38afec70"
+  }
+}

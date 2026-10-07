@@ -1,0 +1,22 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "sklearn": "1.9.0",
+  "torch": "2.14.0+cpu",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 12,
+  "torch_threads": 2,
+  "device": "CPU",
+  "command_arguments": [
+    "outputs/Intelligence-SIG-Recs-2026-main/mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/02_NeuralCTR/run_ctr.py",
+    "--data-dir",
+    "work/provided-datasets",
+    "--artifacts-dir",
+    "work/neural-ctr-artifacts"
+  ],
+  "script_sha256": "bae112b4796241ae24a977a4672da5e0fd4462bec7124adc777d99f0968a8d88",
+  "runtime_seconds": 16.577635399997234,
+  "test_positive_count": 335
+}

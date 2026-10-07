@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="500">
+<rect width="850" height="500" fill="white"/>
+<g font-family="Arial" font-size="13">
+<text x="30" y="30" font-size="18">deeper_dropout: training and validation</text>
+<path d="M85 330.0 H685" stroke="#ddd"/>
+<text x="20" y="334.0">0.053</text>
+<path d="M85 265.0 H685" stroke="#ddd"/>
+<text x="20" y="269.0">0.089</text>
+<path d="M85 200.0 H685" stroke="#ddd"/>
+<text x="20" y="204.0">0.124</text>
+<path d="M85 134.99999999999997 H685" stroke="#ddd"/>
+<text x="20" y="138.99999999999997">0.159</text>
+<path d="M85 70.0 H685" stroke="#ddd"/>
+<text x="20" y="74.0">0.194</text>
+<text x="75.0" y="350">1.00</text>
+<text x="225.0" y="350">2.25</text>
+<text x="375.0" y="350">3.50</text>
+<text x="525.0" y="350">4.75</text>
+<text x="675.0" y="350">6.00</text>
+<text x="220" y="380">Epoch</text>
+<text x="85" y="58">Log loss</text>
+<polyline points="85.00,178.81 205.00,185.92 325.00,209.27 445.00,258.29 565.00,295.63 685.00,318.18" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="85" y="408" fill="#1565c0">Training</text>
+<polyline points="85.00,179.48 205.00,184.17 325.00,183.29 445.00,155.08 565.00,117.77 685.00,81.82" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="85" y="428" fill="#c62828">Validation</text>
+</g></svg>

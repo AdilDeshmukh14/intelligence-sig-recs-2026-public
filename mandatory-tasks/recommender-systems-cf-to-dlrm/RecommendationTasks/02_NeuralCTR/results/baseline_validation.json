@@ -1,0 +1,13 @@
+{
+  "n": 8000,
+  "roc_auc": 0.5,
+  "pr_auc_ap": 0.032,
+  "pr_auc_trapezoid": 0.516,
+  "accuracy": 0.968,
+  "log_loss": 0.1416270696088193,
+  "f1": 0.0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "threshold": 0.5,
+  "brier": 0.030976000000000004
+}

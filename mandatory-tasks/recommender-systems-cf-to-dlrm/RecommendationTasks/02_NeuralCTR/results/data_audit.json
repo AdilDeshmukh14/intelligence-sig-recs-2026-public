@@ -1,0 +1,60 @@
+{
+  "files": {
+    "train.csv": "a6d40a05bb1e626bd27fdaeecaacb879eff85c70c9c7f822692cc8b01e6de2eb",
+    "test.csv": "8eef4b7ce03fde9d8bd7a4591f9ea66e4f9d983b828eea66a64331b8ee90613b"
+  },
+  "duplicates": {
+    "source_train": {
+      "full_rows": 0,
+      "feature_rows": 0
+    },
+    "test": {
+      "full_rows": 0,
+      "feature_rows": 0
+    }
+  },
+  "overlap_train_val_train_test_val_test": [
+    0,
+    0,
+    0
+  ],
+  "split_seed": 2026,
+  "split_counts": {
+    "train": 32000,
+    "validation": 8000,
+    "test": 10000
+  },
+  "training_positive_count": 1024,
+  "training_positive_fraction": 0.032,
+  "validation_positive_count": 256,
+  "numeric_input_width": 26,
+  "categorical_fields": 26,
+  "cardinalities_including_special_tokens": [
+    1339,
+    1788,
+    2793,
+    624,
+    1066,
+    5,
+    1937,
+    554,
+    22,
+    1551,
+    1442,
+    2918,
+    11,
+    501,
+    1116,
+    35,
+    5,
+    172,
+    16,
+    1294,
+    1681,
+    1394,
+    1346,
+    2075,
+    31,
+    25
+  ]
+}

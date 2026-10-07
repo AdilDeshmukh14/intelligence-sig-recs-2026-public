@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="500">
+<rect width="850" height="500" fill="white"/>
+<g font-family="Arial" font-size="13">
+<text x="30" y="30" font-size="18">small: training and validation</text>
+<path d="M85 330.0 H685" stroke="#ddd"/>
+<text x="20" y="334.0">0.053</text>
+<path d="M85 265.0 H685" stroke="#ddd"/>
+<text x="20" y="269.0">0.088</text>
+<path d="M85 200.0 H685" stroke="#ddd"/>
+<text x="20" y="204.0">0.123</text>
+<path d="M85 135.00000000000003 H685" stroke="#ddd"/>
+<text x="20" y="139.00000000000003">0.158</text>
+<path d="M85 70.0 H685" stroke="#ddd"/>
+<text x="20" y="74.0">0.192</text>
+<text x="75.0" y="350">1.00</text>
+<text x="225.0" y="350">2.50</text>
+<text x="375.0" y="350">4.00</text>
+<text x="525.0" y="350">5.50</text>
+<text x="675.0" y="350">7.00</text>
+<text x="220" y="380">Epoch</text>
+<text x="85" y="58">Log loss</text>
+<polyline points="85.00,174.44 185.00,182.74 285.00,201.40 385.00,239.31 485.00,276.14 585.00,302.06 685.00,318.18" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="85" y="408" fill="#1565c0">Training</text>
+<polyline points="85.00,175.43 185.00,181.54 285.00,183.63 385.00,171.13 485.00,143.13 585.00,111.41 685.00,81.82" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="85" y="428" fill="#c62828">Validation</text>
+</g></svg>

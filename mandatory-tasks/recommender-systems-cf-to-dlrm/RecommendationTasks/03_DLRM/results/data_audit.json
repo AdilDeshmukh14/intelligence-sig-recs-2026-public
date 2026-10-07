@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "train.csv": "a6d40a05bb1e626bd27fdaeecaacb879eff85c70c9c7f822692cc8b01e6de2eb",
+    "test.csv": "8eef4b7ce03fde9d8bd7a4591f9ea66e4f9d983b828eea66a64331b8ee90613b"
+  },
+  "same_split_as_neural_ctr": true,
+  "same_preprocessing_as_neural_ctr": true,
+  "seed": 2026,
+  "split_counts": {
+    "train": 32000,
+    "validation": 8000,
+    "test": 10000
+  },
+  "training_clicks": 1024,
+  "training_prevalence": 0.032,
+  "validation_clicks": 256,
+  "duplicate_feature_rows": 0,
+  "cross_split_overlaps": 0,
+  "preprocessing_helper_sha256": "bae112b4796241ae24a977a4672da5e0fd4462bec7124adc777d99f0968a8d88"
+}

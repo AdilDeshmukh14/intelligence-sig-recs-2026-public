@@ -1,0 +1,50 @@
+{
+  "source": "https://files.grouplens.org/datasets/movielens/ml-100k.zip",
+  "archive_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "file_sha256": {
+    "u1.base": "ce253ec86c448b44fb3ba9a30d12dcfc2e9210cbde71efada3730c22e9ac212a",
+    "u1.test": "18c6014a4b2c7324f250a63f8904a7b16b2b19f911129e346141507b0cbac950"
+  },
+  "seed": 2026,
+  "missing_values": 0,
+  "duplicate_pairs": 0,
+  "overlapping_pairs": 0,
+  "training_users": 943,
+  "training_items": 1628,
+  "training_density": 0.04686868976370567,
+  "global_mean": 3.5266215446194042,
+  "splits": {
+    "train": {
+      "rows": 71953,
+      "unknown_user_rows": 0,
+      "unknown_item_rows": 0
+    },
+    "validation": {
+      "rows": 8047,
+      "unknown_user_rows": 0,
+      "unknown_item_rows": 23
+    },
+    "test": {
+      "rows": 20000,
+      "unknown_user_rows": 0,
+      "unknown_item_rows": 38
+    }
+  },
+  "training_rating_counts": {
+    "1": 4243,
+    "2": 8284,
+    "3": 19820,
+    "4": 24550,
+    "5": 15056
+  },
+  "training_user_interaction_count": {
+    "min": 3,
+    "median": 45.0,
+    "max": 616
+  },
+  "training_item_interaction_count": {
+    "min": 1,
+    "median": 20.0,
+    "max": 438
+  }
+}

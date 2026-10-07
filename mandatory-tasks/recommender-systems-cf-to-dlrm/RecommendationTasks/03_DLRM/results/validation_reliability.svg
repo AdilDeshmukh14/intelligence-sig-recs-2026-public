@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="500">
+<rect width="850" height="500" fill="white"/>
+<g font-family="Arial" font-size="13">
+<text x="30" y="30" font-size="18">validation: reliability (equal-count bins)</text>
+<path d="M85 330.0 H685" stroke="#ddd"/>
+<text x="20" y="334.0">-0.005</text>
+<path d="M85 265.0 H685" stroke="#ddd"/>
+<text x="20" y="269.0">0.022</text>
+<path d="M85 200.0 H685" stroke="#ddd"/>
+<text x="20" y="204.0">0.048</text>
+<path d="M85 135.0 H685" stroke="#ddd"/>
+<text x="20" y="139.0">0.075</text>
+<path d="M85 70.0 H685" stroke="#ddd"/>
+<text x="20" y="74.0">0.101</text>
+<text x="75.0" y="350">0.00</text>
+<text x="225.0" y="350">0.02</text>
+<text x="375.0" y="350">0.05</text>
+<text x="525.0" y="350">0.07</text>
+<text x="675.0" y="350">0.10</text>
+<text x="220" y="380">Mean predicted click probability</text>
+<text x="85" y="58">Observed click fraction</text>
+<polyline points="140.35,315.11 157.17,287.49 168.51,278.28 178.79,284.42 190.11,281.35 206.06,235.30 234.24,213.81 281.60,232.23 366.02,164.70 616.60,103.31" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="85" y="408" fill="#1565c0">DLRM</text>
+<polyline points="85.00,318.18 685.00,81.82" fill="none" stroke="#c62828" stroke-width="2"/>
+<text x="85" y="428" fill="#c62828">Perfect calibration</text>
+</g></svg>

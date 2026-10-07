@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.joblib
+*.npz
+train_images/
+test_images/

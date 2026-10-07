@@ -1,0 +1,148 @@
+{
+  "seed": 2026,
+  "text_model": "character",
+  "image_model": "appearance",
+  "final_model": "fusion_hash",
+  "dimensions": {
+    "word": 11407,
+    "word_bigram": 30000,
+    "character": 30000,
+    "color": 48,
+    "spatial": 96,
+    "appearance": 159
+  },
+  "threshold_grid": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "selected": {
+    "word": {
+      "threshold": 0.5,
+      "matching_f1": 0.7383449148405087,
+      "pair_precision": 0.7387008773870087,
+      "pair_recall": 0.5699414073610558,
+      "pair_f1": 0.6434397276989274,
+      "false_positive_directed_pairs": 7088,
+      "false_negative_directed_pairs": 15120,
+      "listings": 6894,
+      "model": "word",
+      "split": "validation"
+    },
+    "word_bigram": {
+      "threshold": 0.5,
+      "matching_f1": 0.7125382523983959,
+      "pair_precision": 0.7552993348115299,
+      "pair_recall": 0.48444166334831334,
+      "pair_f1": 0.590282109932765,
+      "false_positive_directed_pairs": 5518,
+      "false_negative_directed_pairs": 18126,
+      "listings": 6894,
+      "model": "word_bigram",
+      "split": "validation"
+    },
+    "character": {
+      "threshold": 0.5,
+      "matching_f1": 0.7622039860007122,
+      "pair_precision": 0.7610058697972252,
+      "pair_recall": 0.649013026907105,
+      "pair_f1": 0.7005618494980197,
+      "false_positive_directed_pairs": 7166,
+      "false_negative_directed_pairs": 12340,
+      "listings": 6894,
+      "model": "character",
+      "split": "validation"
+    },
+    "color": {
+      "threshold": 0.95,
+      "matching_f1": 0.28501140838252303,
+      "pair_precision": 0.0028546025015174963,
+      "pair_recall": 0.3798850901644007,
+      "pair_f1": 0.0056666238148393765,
+      "false_positive_directed_pairs": 4665404,
+      "false_negative_directed_pairs": 21802,
+      "listings": 6894,
+      "model": "color",
+      "split": "validation"
+    },
+    "spatial": {
+      "threshold": 0.95,
+      "matching_f1": 0.2332128674697208,
+      "pair_precision": 0.0023962301668712972,
+      "pair_recall": 0.4318789464702201,
+      "pair_f1": 0.0047660166440199265,
+      "false_positive_directed_pairs": 6321436,
+      "false_negative_directed_pairs": 19974,
+      "listings": 6894,
+      "model": "spatial",
+      "split": "validation"
+    },
+    "appearance": {
+      "threshold": 0.95,
+      "matching_f1": 0.583525244329756,
+      "pair_precision": 0.3392675483214649,
+      "pair_recall": 0.22765800102394904,
+      "pair_f1": 0.2724765957446808,
+      "false_positive_directed_pairs": 15588,
+      "false_negative_directed_pairs": 27154,
+      "listings": 6894,
+      "model": "appearance",
+      "split": "validation"
+    },
+    "fusion_equal": {
+      "threshold": 0.6,
+      "matching_f1": 0.7739318154745604,
+      "pair_precision": 0.7630703926423771,
+      "pair_recall": 0.6135730132544513,
+      "pair_f1": 0.6802043261651006,
+      "false_positive_directed_pairs": 6698,
+      "false_negative_directed_pairs": 13586,
+      "listings": 6894,
+      "model": "fusion_equal",
+      "split": "validation"
+    },
+    "fusion_text75": {
+      "threshold": 0.5,
+      "matching_f1": 0.7693868776948417,
+      "pair_precision": 0.6977697605772384,
+      "pair_recall": 0.7261505205074237,
+      "pair_f1": 0.7116773060519053,
+      "false_positive_directed_pairs": 11058,
+      "false_negative_directed_pairs": 9628,
+      "listings": 6894,
+      "model": "fusion_text75",
+      "split": "validation"
+    },
+    "fusion_hash": {
+      "threshold": 0.6,
+      "matching_f1": 0.7776501978062121,
+      "pair_precision": 0.7647512804321898,
+      "pair_recall": 0.6200580237783719,
+      "pair_f1": 0.6848454385524,
+      "false_positive_directed_pairs": 6706,
+      "false_negative_directed_pairs": 13358,
+      "listings": 6894,
+      "model": "fusion_hash",
+      "split": "validation"
+    }
+  },
+  "fusion": {
+    "fusion_equal": {
+      "text_weight": 0.5,
+      "phash_override": false
+    },
+    "fusion_text75": {
+      "text_weight": 0.75,
+      "phash_override": false
+    },
+    "fusion_hash": {
+      "text_weight": 0.5,
+      "phash_override": true
+    }
+  }
+}

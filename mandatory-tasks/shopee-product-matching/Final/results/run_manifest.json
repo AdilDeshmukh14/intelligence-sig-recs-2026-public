@@ -1,0 +1,23 @@
+{
+  "runtime_seconds": 491.01229969994165,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "sklearn": "1.9.0",
+  "scipy": "1.18.1",
+  "pillow": "12.3.0",
+  "device": "CPU",
+  "blas_threads": 2,
+  "data_sha256": {
+    "train.csv": "82b8ec57e81b603e00c63779b7eeea69a2bd7d9cbb48377657cf547b422f9175",
+    "test.csv": "b881ec236653583e9105fc3a7bec191ac0604852279f42596c12e90c61af1dd6",
+    "sample_submission.csv": "164bce85bd72fccdac54b3a8842474a90ed5d0b712d36140b437a9c24fa205e2"
+  },
+  "source_sha256": {
+    "matching.py": "2495e115ccd44c4901417d52d482bca1f7135e8da99014ee0e599dd539482ede",
+    "reporting.py": "e9064c18324218b789714bec5234d10a1d39ff583e8804d134f8ac032f2e2be6",
+    "run.py": "7fc2f8d2d80413383e866f9cd53c49014b06b2d187e9eef97e1e6582ff92b9bb",
+    "test_matching.py": "30c0c6502252cdfa410a89424de63fd1d053c210f6e06df296d7ffe7676c4558"
+  },
+  "note": "Representation and threshold selection use validation only; image descriptors have no learned weights."
+}

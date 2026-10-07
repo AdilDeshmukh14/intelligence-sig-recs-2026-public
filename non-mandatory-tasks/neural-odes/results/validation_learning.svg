@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550">
+<rect width="1000" height="550" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#222">
+<text x="35" y="30" font-size="21">Checkpoint selection: parameter-disjoint validation rollouts</text>
+<path d="M90 380.00 H810" stroke="#ddd"/>
+<text x="10" y="385.00">-0.0105</text>
+<path d="M90 320.00 H810" stroke="#ddd"/>
+<text x="10" y="325.00">0.0374</text>
+<path d="M90 260.00 H810" stroke="#ddd"/>
+<text x="10" y="265.00">0.0854</text>
+<path d="M90 200.00 H810" stroke="#ddd"/>
+<text x="10" y="205.00">0.133</text>
+<path d="M90 140.00 H810" stroke="#ddd"/>
+<text x="10" y="145.00">0.181</text>
+<path d="M90 80.00 H810" stroke="#ddd"/>
+<text x="10" y="85.00">0.229</text>
+<text x="80.00" y="405">40</text>
+<text x="200.00" y="405">100</text>
+<text x="320.00" y="405">160</text>
+<text x="440.00" y="405">220</text>
+<text x="560.00" y="405">280</text>
+<text x="680.00" y="405">340</text>
+<text x="800.00" y="405">400</text>
+<polyline points="90.00,334.80 170.00,337.65 250.00,340.08 330.00,341.21 410.00,348.12 490.00,353.59 570.00,357.93 650.00,360.31 730.00,358.73 810.00,361.58" stroke="#2364aa" stroke-width="2" fill="none"/>
+<path d="M50 475 h25" stroke="#2364aa" stroke-width="3"/>
+<text x="82" y="480">node_clean</text>
+<polyline points="90.00,98.42 170.00,290.98 250.00,334.11 330.00,341.27 410.00,342.92 490.00,340.01 570.00,340.26 650.00,341.68 730.00,343.67 810.00,350.56" stroke="#d1495b" stroke-width="2" fill="none"/>
+<path d="M370 475 h25" stroke="#d1495b" stroke-width="3"/>
+<text x="402" y="480">gru_clean</text>
+<polyline points="90.00,334.16 170.00,336.66 250.00,337.51 330.00,337.78 410.00,345.45 490.00,351.35 570.00,356.91 650.00,360.19 730.00,357.74 810.00,357.58" stroke="#178653" stroke-width="2" fill="none"/>
+<path d="M690 475 h25" stroke="#178653" stroke-width="3"/>
+<text x="722" y="480">node_noisy</text>
+<polyline points="90.00,104.92 170.00,293.41 250.00,334.57 330.00,339.40 410.00,340.74 490.00,332.12 570.00,325.54 650.00,337.05 730.00,337.29 810.00,331.90" stroke="#a06b00" stroke-width="2" fill="none"/>
+<path d="M50 505 h25" stroke="#a06b00" stroke-width="3"/>
+<text x="82" y="510">gru_noisy</text>
+<polyline points="90.00,334.49 170.00,337.58 250.00,339.48 330.00,340.20 410.00,346.74 490.00,353.17 570.00,357.10 650.00,360.03 730.00,358.67 810.00,357.79" stroke="#784bb1" stroke-width="2" fill="none"/>
+<path d="M370 505 h25" stroke="#784bb1" stroke-width="3"/>
+<text x="402" y="510">node_smoothed</text>
+<text x="390" y="438">Optimizer updates</text>
+<text x="90" y="54">Validation MSE</text>
+</g></svg>
