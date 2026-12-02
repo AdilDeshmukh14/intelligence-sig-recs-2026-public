@@ -1,4 +1,4 @@
-"""Small mathematical checks, using synthetic data only (never the final test set)."""
+
 import unittest
 import numpy as np
 from run_cf import MatrixFactorization, UserNeighbors, split_validation, pair_keys, id_maps, encode
