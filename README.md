@@ -1,51 +1,51 @@
-# Intelligence SIG recruitment — interview review
+# Machine Learning & Recommendation Systems
 
-This repository presents selected recruitment work for interview discussion. It is a partial review portfolio, not a claim that all mandatory recruitment tasks are included.
+A collection of selected machine-learning implementations and experiments, with a focus on recommendation systems, product matching, and model evaluation.
 
-## 🔗 Code & Project Navigation
+## Featured project
 
-### Mandatory Tasks
+### Shopee Product Matching — multimodal product retrieval
 
-**1. Collaborative Filtering**
+Builds a product-matching pipeline that identifies listings referring to the same underlying product using listing titles and product images.
 
-- [Implementation — `run_cf.py`](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/01_CollaborativeFiltering/run_cf.py)
-- [Tests — `test_cf.py`](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/01_CollaborativeFiltering/test_cf.py)
+**Best recorded configuration:** character-level TF-IDF + handcrafted image descriptors, with a perceptual-hash score override.
 
-**2. Neural CTR**
+| Metric | Validation | Held-out test |
+|---|---:|---:|
+| Macro matching F1 | 0.7777 | 0.7692 |
+| Pair precision | 0.7648 | 0.6544 |
+| Pair recall | 0.6201 | 0.6789 |
 
-- [Implementation — `run_ctr.py`](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/02_NeuralCTR/run_ctr.py)
-- [Tests — `test_ctr.py`](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/02_NeuralCTR/test_ctr.py)
+The held-out test split contains 6,805 listings. These are local split results, **not Kaggle leaderboard scores**. The public Kaggle test file was used only for a submission-format check.
 
-**3. DLRM**
+**What the implementation covers**
+- Text representations: word and character TF-IDF.
+- Image representations: HSV histograms, spatial colour features and low-frequency DCT features.
+- Multimodal score fusion and an optional perceptual-hash signal.
+- Duplicate-aware connected-component splitting to reduce leakage across train, validation and test.
+- Validation-based threshold selection, held-out evaluation and concrete false-positive / false-negative analysis.
+- CPU-conscious blockwise similarity computation and reproducible experiment outputs.
 
-- [Implementation — `run_dlrm.py`](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/03_DLRM/run_dlrm.py)
-- [Tests — `test_dlrm.py`](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/03_DLRM/test_dlrm.py)
+Start with the [project overview](mandatory-tasks/shopee-product-matching/PROJECT.md), then see the [implementation guide](mandatory-tasks/shopee-product-matching/GUIDE.md), [source code](mandatory-tasks/shopee-product-matching/src/) and [final report](mandatory-tasks/shopee-product-matching/Final/report.pdf).
 
-**4. Shopee Product Matching**
+## Other selected work
 
-- [Source code](mandatory-tasks/shopee-product-matching/src/)
-- [Matching implementation](mandatory-tasks/shopee-product-matching/src/matching.py)
-- [Reporting](mandatory-tasks/shopee-product-matching/src/reporting.py)
-- [Tests](mandatory-tasks/shopee-product-matching/src/test_matching.py)
+### Recommendation systems: collaborative filtering to DLRM
+A progression from neighborhood methods and matrix factorization to a neural click-through-rate model and a DLRM-style architecture.
 
-### Elective / Non-Mandatory
+- [Project overview and task structure](mandatory-tasks/recommender-systems-cf-to-dlrm/README.md)
+- [Collaborative filtering implementation](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/01_CollaborativeFiltering/run_cf.py)
+- [Neural CTR implementation](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/02_NeuralCTR/run_ctr.py)
+- [DLRM implementation](mandatory-tasks/recommender-systems-cf-to-dlrm/RecommendationTasks/03_DLRM/run_dlrm.py)
 
-**Neural ODEs**
+### Neural ODEs
+A controlled dynamical-systems experiment comparing a Neural ODE with a recurrent baseline, including parameter-held-out trajectories and noisy observations.
 
 - [Implementation](non-mandatory-tasks/neural-odes/model.py)
-- [Data pipeline](non-mandatory-tasks/neural-odes/data.py)
-- [Tests](non-mandatory-tasks/neural-odes/test_ode.py)
+- [Experiment report](non-mandatory-tasks/neural-odes/results/REPORT.md)
 
-Start with the links above to inspect the implementation directly; the full project structure, experiments, results, and documentation are organized in the folders below.
+## Reproducibility and scope
 
-| Included work | Start here |
-| --- | --- |
-| Mandatory 1: collaborative filtering, Neural CTR, DLRM | [Overview](mandatory-tasks/recommender-systems-cf-to-dlrm/README.md) |
-| Mandatory 3: Shopee product matching | [Execution and design](mandatory-tasks/shopee-product-matching/GUIDE.md) |
-| Elective: Neural ODEs | [Task README](non-mandatory-tasks/neural-odes/README.md) |
+Each project folder contains its own dependencies, implementation notes, recorded results and reproduction guidance. Dataset files and large intermediate artifacts are kept outside the repository where appropriate.
 
-Each task retains its recorded results, reports, limitations and reproduction instructions. Other elective folders contain organizer task prompts and are not presented as completed submissions. Publication checks are recorded in `submission/PUBLIC-REVIEW.md`. This copy starts with one publication snapshot; it does not reproduce incremental development history.
-
-The recommender's `02_NeuralCTR` is a required subtask used by DLRM and remains included. Its numbering is local to the recommender task.
-
-Use task guides for dependencies and supply explicit external data, artifact and output directories. Raw datasets and model artifacts are not intended for upload. The original recruitment instructions required private submission; this interview portfolio does not replace that submission procedure.
+This repository is a public portfolio snapshot of selected work completed in the context of Intelligence SIG activities. It is not a claim that every task prompt or elective folder represents a completed project. See [publication notes](submission/PUBLIC-REVIEW.md) for the snapshot's scope and checks.
