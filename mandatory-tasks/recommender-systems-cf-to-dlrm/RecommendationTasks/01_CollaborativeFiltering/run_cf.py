@@ -1,7 +1,4 @@
-"""Own user-neighbor CF and biased MF; no recommender package or pretrained weights.
 
-Run --help for data preparation and experiment options. Only NumPy is required.
-"""
 
 import argparse
 import csv
